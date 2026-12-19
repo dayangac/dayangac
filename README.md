@@ -5,6 +5,6 @@ orgs
 - [HisarCS](https://github.com/HisarCS)
 
 regular open source contributions
-- [OCaml-LSP](https://github.com/ocaml/ocaml-lsp) — Language Server Protocol implementation for OCaml
-- [OCaml-Re](https://github.com/ocaml/ocaml-re) — Pure OCaml regular-expression library
+- [ocaml-lsp](https://github.com/ocaml/ocaml-lsp) — Language Server Protocol implementation for OCaml
+- [ocaml-re](https://github.com/ocaml/ocaml-re) — Pure OCaml regular-expression library
 - [manifold](https://github.com/elalish/manifold) - A geometry library dedicated to creating and operating on manifold triangle meshes
